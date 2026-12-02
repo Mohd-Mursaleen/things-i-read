@@ -1,7 +1,8 @@
-# Paper title
+# Title
 
-- **Link:** https://arxiv.org/abs/XXXX.XXXXX
-- **Authors / lab:**
+- **Type:** paper / article / blog post / talk
+- **Link:**
+- **Author / lab / publication:**
 - **Published:**
 - **Read on:** YYYY-MM-DD
 - **Tags:**
@@ -10,16 +11,16 @@
 
 ## How it works
 
-A diagram first (mermaid block or a PNG in `../diagrams/`), then 2 or 3 short paras that follow one concrete example through the method.
+A diagram first (mermaid block or a PNG in `../diagrams/`), then 2 or 3 short paras that follow one concrete example through the idea.
 
 ```mermaid
 flowchart LR
-  A[input] --> B[method] --> C[output]
+  A[input] --> B[idea] --> C[output]
 ```
 
-## What the paper shows
+## What it shows
 
-Numbers from the paper only. Cite the section if it helps.
+The author's evidence: numbers, results, or the core argument. Nothing of mine here.
 
 ## Takeaway for me
 

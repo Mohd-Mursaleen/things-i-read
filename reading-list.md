@@ -1,6 +1,6 @@
 # Reading list
 
-Picked from past research sessions. Move a paper into `papers/` once it's read.
+Papers and articles to read. Picked from past research sessions. Move it into `notes/` once it's read.
 
 ## Reliability and evals
 
