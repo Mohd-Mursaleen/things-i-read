@@ -13,6 +13,7 @@ One file per read in `notes/`. Each one has a diagram, a few short paras in plai
 | 2026-11-20 | [Towards a Science of AI Agent Reliability](notes/2026-11-20-agent-reliability.md) | paper | reliability, evals | Nothing yet. Proposed: run every agent test 5x plus reworded inputs |
 | 2026-11-30 | [MeMo: Memory as a Model](notes/2026-11-30-memo.md) | paper | memory, fine-tuning | **Experiment on atlas.** Trained a 1.5B memory model on iota's memories. Retrieval won 28/34 vs adapter 14/34 |
 | 2026-11-30 | [GPT-6 Astra: Weight-Space Programming](notes/2026-11-30-astra-weight-space.md) | blog post | interpretability, weight editing | Nothing yet |
+| 2026-12-02 | [Daily winning trap](notes/2026-12-02-daily-winning-trap.md) | article | decision-making, risk | Nothing yet |
 
 ## Up next
 
