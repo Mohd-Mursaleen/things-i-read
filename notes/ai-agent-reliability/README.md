@@ -12,7 +12,7 @@ Agents are getting smarter much faster than they're getting dependable. One accu
 
 ## How it works
 
-![Reliability = 4 checks](../diagrams/agent-reliability-4-checks.png)
+![Reliability = 4 checks](agent-reliability-4-checks.png)
 
 They borrow from aviation and nuclear safety and break reliability into four dimensions, with 12 metrics in total:
 

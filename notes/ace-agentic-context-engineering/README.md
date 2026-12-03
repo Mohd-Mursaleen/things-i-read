@@ -13,7 +13,7 @@ The model never changes. Its instruction notebook (a "playbook") gets better aft
 
 ## How it works
 
-![ACE learning loop](../diagrams/ace-learning-loop.png)
+![ACE learning loop](ace-learning-loop.png)
 
 There are three roles. The **generator** attempts the task. The **reflector** looks at what happened and pulls out a lesson. The **curator** adds or edits that one entry in the playbook, and leaves every other lesson alone.
 
@@ -21,7 +21,7 @@ Example: a coding agent runs `npm install` and fails because the repo uses pnpm.
 
 The key detail is **small edits, not rewrites**. Older methods kept rewriting the whole prompt to keep it short. Over many rounds the details got sanded off. The paper calls this **context collapse**. ACE keeps lessons as separate numbered bullets with helpful/harmful counters, so one update can't wipe out the rest.
 
-![Store and supply](../diagrams/ace-example-store-and-supply.png)
+![Store and supply](ace-example-store-and-supply.png)
 
 ## What the paper shows
 
@@ -35,7 +35,7 @@ Save specific lessons, update them one at a time, and never let a "summarise eve
 
 Saving a note is not proof of learning. Check two things separately: was the lesson actually in the model's input, and did the agent's actions follow it? For rules that really matter, enforce them in code.
 
-![Verify and enforce](../diagrams/ace-example-verify-and-enforce.png)
+![Verify and enforce](ace-example-verify-and-enforce.png)
 
 ## What we did
 

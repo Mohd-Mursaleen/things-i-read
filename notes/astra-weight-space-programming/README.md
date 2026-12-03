@@ -13,7 +13,7 @@ A big model was given a small model's raw weights in a Python session and fixed 
 
 ## How it works
 
-![How Astra fixed Qwen](../diagrams/astra-qwen-fix.png)
+![How Astra fixed Qwen](astra-qwen-fix.png)
 
 Astra got Qwen3.5-0.8B's weights loaded in Python and up to 50 practice batches of math problems. Gradients and training loops weren't allowed.
 

@@ -11,7 +11,7 @@
 
 ## How it works
 
-A diagram first (mermaid block or a PNG in `../diagrams/`), then 2 or 3 short paras that follow one concrete example through the idea.
+A diagram first (mermaid block or a PNG in this folder), then 2 or 3 short paras that follow one concrete example through the idea.
 
 ```mermaid
 flowchart LR
